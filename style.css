@@ -139,16 +139,6 @@ a.release:is(:hover,:focus-visible),a.release:is(:hover,:focus-visible) .cat {
   text-decoration: none;
 }
 
-a.release:is(:hover,:focus-visible)::before {
-  content: "";
-  width: .75rem;
-  height: 1px;
-  left: -1.45rem;
-  top: .94rem;
-  background: currentColor;
-  position: absolute;
-}
-
 footer {
   display: flex;
   flex-wrap: wrap;
@@ -254,10 +244,6 @@ footer a {
     line-height: 1.4;
     align-content: center;
     padding: .62rem 0;
-  }
-
-  a.release:is(:hover,:focus-visible)::before {
-    display: none;
   }
 
   footer {
