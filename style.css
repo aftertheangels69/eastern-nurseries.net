@@ -65,8 +65,9 @@ header {
   white-space: nowrap;
 }
 
-.brand:hover {
-  text-decoration: none;
+.brand,
+.flower {
+  cursor: default;
 }
 
 .links {
