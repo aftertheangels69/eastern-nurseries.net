@@ -117,6 +117,16 @@ main {
   text-transform: uppercase;
 }
 
+/* Keep the em dash in copied text and draw a uniform stroke on screen. */
+.separator {
+  display: inline-block;
+  width: 1em;
+  height: 0;
+  overflow: hidden;
+  border-top: 1px solid currentColor;
+  vertical-align: .31em;
+}
+
 .cat {
   color: #696969;
   font-size: .77rem;
